@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+
+{% block title %}Recommendation Demo - AI Product Tagging{% endblock %}
+
+{% block content %}
+  <section class="page-heading">
+    <h1>Recommendation Engine Demonstration</h1>
+    <p>Select a product to compare manual tag recommendations with AI tag recommendations.</p>
+  </section>
+
+  {% if data_error %}
+    <p class="message error">{{ data_error }}</p>
+  {% else %}
+    <form method="get" action="{{ url_for('recommendations') }}" class="selector-form">
+      <label>
+        Select product
+        <select name="product_id" onchange="this.form.submit()">
+          {% for product in products %}
+            <option value="{{ product.id }}" {% if selected_product.id == product.id %}selected{% endif %}>
+              {{ product.name }}
+            </option>
+          {% endfor %}
+        </select>
+      </label>
+      <button class="button" type="submit">Compare</button>
+    </form>
+
+    <section class="product-detail compact">
+      <img src="{{ selected_product.image_url }}" alt="{{ selected_product.name }}">
+      <div>
+        <p class="category">{{ selected_product.category }}</p>
+        <h2>{{ selected_product.name }}</h2>
+        <p>{{ selected_product.description }}</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Comparison Table</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Method</th>
+            <th>Average similarity score</th>
+            <th>Number of matched tags across top 4</th>
+            <th>Recommendation quality note</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in comparison_rows %}
+            <tr>
+              <td>{{ row.method }}</td>
+              <td>{{ row.average_score }}%</td>
+              <td>{{ row.matched_count }}</td>
+              <td>{{ row.note }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </section>
+
+    <section class="recommendation-columns">
+      <div>
+        <h2>Manual Tag Based Recommendations</h2>
+        {% set recommendations = manual_recommendations %}
+        {% include "_recommendation_list.html" %}
+      </div>
+      <div>
+        <h2>AI Tag Based Recommendations</h2>
+        {% set recommendations = ai_recommendations %}
+        {% include "_recommendation_list.html" %}
+      </div>
+    </section>
+  {% endif %}
+{% endblock %}

@@ -1,0 +1,574 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Gaming Mouse",
+    "image_url": "https://placehold.co/400x300?text=Wireless+Gaming+Mouse",
+    "description": "A rechargeable wireless gaming mouse with RGB lighting and adjustable DPI.",
+    "category": "Electronics",
+    "manual_tags": [
+      "wireless",
+      "gaming",
+      "computer"
+    ],
+    "ai_tags": [
+      "wireless",
+      "gaming",
+      "mouse",
+      "rgb",
+      "rechargeable"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Bluetooth Noise Cancelling Headphones",
+    "image_url": "https://placehold.co/400x300?text=Bluetooth+Headphones",
+    "description": "Over-ear Bluetooth headphones with active noise cancellation and long battery life.",
+    "category": "Electronics",
+    "manual_tags": [
+      "headphones",
+      "bluetooth",
+      "audio"
+    ],
+    "ai_tags": [
+      "bluetooth",
+      "headphones",
+      "noise-cancelling",
+      "wireless",
+      "audio"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Portable USB-C Power Bank",
+    "image_url": "https://placehold.co/400x300?text=USB-C+Power+Bank",
+    "description": "Compact 20000mAh power bank with USB-C fast charging for phones and tablets.",
+    "category": "Electronics",
+    "manual_tags": [
+      "charger",
+      "portable",
+      "battery"
+    ],
+    "ai_tags": [
+      "power-bank",
+      "usb-c",
+      "fast-charging",
+      "portable",
+      "rechargeable"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Smart Fitness Watch",
+    "image_url": "https://placehold.co/400x300?text=Smart+Fitness+Watch",
+    "description": "Water-resistant fitness watch with heart rate tracking, step counter, and notifications.",
+    "category": "Electronics",
+    "manual_tags": [
+      "watch",
+      "fitness",
+      "smart"
+    ],
+    "ai_tags": [
+      "smartwatch",
+      "fitness",
+      "heart-rate",
+      "water-resistant",
+      "notifications"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Mechanical Backlit Keyboard",
+    "image_url": "https://placehold.co/400x300?text=Mechanical+Keyboard",
+    "description": "Full-size mechanical keyboard with tactile switches, white backlighting, and USB connection.",
+    "category": "Electronics",
+    "manual_tags": [
+      "keyboard",
+      "mechanical",
+      "computer"
+    ],
+    "ai_tags": [
+      "mechanical",
+      "keyboard",
+      "backlit",
+      "gaming",
+      "usb"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Men's Lightweight Running Jacket",
+    "image_url": "https://placehold.co/400x300?text=Running+Jacket",
+    "description": "Breathable lightweight jacket for running with zip pockets and reflective details.",
+    "category": "Fashion",
+    "manual_tags": [
+      "jacket",
+      "men",
+      "running"
+    ],
+    "ai_tags": [
+      "menswear",
+      "running",
+      "jacket",
+      "lightweight",
+      "reflective"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Women's Cotton Summer Dress",
+    "image_url": "https://placehold.co/400x300?text=Cotton+Summer+Dress",
+    "description": "Soft cotton knee-length summer dress with floral print and relaxed fit.",
+    "category": "Fashion",
+    "manual_tags": [
+      "dress",
+      "cotton",
+      "women"
+    ],
+    "ai_tags": [
+      "womenswear",
+      "cotton",
+      "summer",
+      "dress",
+      "floral"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Leather Office Backpack",
+    "image_url": "https://placehold.co/400x300?text=Leather+Backpack",
+    "description": "Professional leather backpack with laptop sleeve, front pocket, and padded straps.",
+    "category": "Fashion",
+    "manual_tags": [
+      "bag",
+      "leather",
+      "office"
+    ],
+    "ai_tags": [
+      "backpack",
+      "leather",
+      "laptop",
+      "office",
+      "padded"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Classic White Sneakers",
+    "image_url": "https://placehold.co/400x300?text=White+Sneakers",
+    "description": "Minimal white lace-up sneakers with cushioned insole for everyday casual wear.",
+    "category": "Fashion",
+    "manual_tags": [
+      "shoes",
+      "white",
+      "casual"
+    ],
+    "ai_tags": [
+      "sneakers",
+      "white",
+      "lace-up",
+      "casual",
+      "cushioned"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Slim Fit Denim Jeans",
+    "image_url": "https://placehold.co/400x300?text=Denim+Jeans",
+    "description": "Blue slim fit denim jeans made with stretch fabric for comfortable daily wear.",
+    "category": "Fashion",
+    "manual_tags": [
+      "denim",
+      "jeans",
+      "slim fit",
+      "stretch",
+      "blue"
+    ],
+    "ai_tags": [
+      "denim",
+      "jeans",
+      "slim fit",
+      "stretch",
+      "blue"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Non-Stick Ceramic Frying Pan",
+    "image_url": "https://placehold.co/400x300?text=Ceramic+Frying+Pan",
+    "description": "Durable non-stick ceramic frying pan suitable for gas, electric, and induction cooktops.",
+    "category": "Home",
+    "manual_tags": [
+      "pan",
+      "kitchen",
+      "ceramic"
+    ],
+    "ai_tags": [
+      "frying-pan",
+      "ceramic",
+      "non-stick",
+      "induction",
+      "kitchen"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Memory Foam Pillow",
+    "image_url": "https://placehold.co/400x300?text=Memory+Foam+Pillow",
+    "description": "Ergonomic memory foam pillow that supports the neck and improves sleeping comfort.",
+    "category": "Home",
+    "manual_tags": [
+      "pillow",
+      "sleep",
+      "foam"
+    ],
+    "ai_tags": [
+      "pillow",
+      "memory-foam",
+      "ergonomic",
+      "neck-support",
+      "sleep"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "LED Desk Lamp with USB Port",
+    "image_url": "https://placehold.co/400x300?text=LED+Desk+Lamp",
+    "description": "Adjustable LED desk lamp with brightness levels, touch control, and built-in USB charging.",
+    "category": "Home",
+    "manual_tags": [
+      "lamp",
+      "desk",
+      "led"
+    ],
+    "ai_tags": [
+      "desk-lamp",
+      "led",
+      "adjustable",
+      "usb-charging",
+      "touch-control"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Cotton Bath Towel Set",
+    "image_url": "https://placehold.co/400x300?text=Bath+Towel+Set",
+    "description": "Soft absorbent cotton towel set for bathroom use, including bath and hand towels.",
+    "category": "Home",
+    "manual_tags": [
+      "towel",
+      "cotton",
+      "bath"
+    ],
+    "ai_tags": [
+      "towels",
+      "cotton",
+      "bathroom",
+      "absorbent",
+      "soft"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Stainless Steel Water Bottle",
+    "image_url": "https://placehold.co/400x300?text=Steel+Water+Bottle",
+    "description": "Reusable insulated stainless steel bottle that keeps drinks cold or hot for hours.",
+    "category": "Home",
+    "manual_tags": [
+      "bottle",
+      "steel",
+      "water"
+    ],
+    "ai_tags": [
+      "water-bottle",
+      "stainless-steel",
+      "insulated",
+      "reusable",
+      "travel"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Adjustable Dumbbell Set",
+    "image_url": "https://placehold.co/400x300?text=Adjustable+Dumbbells",
+    "description": "Space-saving adjustable dumbbells for strength training and home workouts.",
+    "category": "Sports",
+    "manual_tags": [
+      "weights",
+      "fitness",
+      "home"
+    ],
+    "ai_tags": [
+      "dumbbells",
+      "adjustable",
+      "strength-training",
+      "home-workout",
+      "fitness"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Yoga Mat with Carry Strap",
+    "image_url": "https://placehold.co/400x300?text=Yoga+Mat",
+    "description": "Non-slip yoga mat with cushioned surface and carry strap for studio or home practice.",
+    "category": "Sports",
+    "manual_tags": [
+      "yoga",
+      "mat",
+      "exercise"
+    ],
+    "ai_tags": [
+      "yoga",
+      "mat",
+      "non-slip",
+      "cushioned",
+      "carry-strap"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Breathable Cycling Gloves",
+    "image_url": "https://placehold.co/400x300?text=Cycling+Gloves",
+    "description": "Padded cycling gloves with breathable mesh fabric and anti-slip palm grip.",
+    "category": "Sports",
+    "manual_tags": [
+      "gloves",
+      "cycling",
+      "sport"
+    ],
+    "ai_tags": [
+      "cycling",
+      "gloves",
+      "padded",
+      "breathable",
+      "anti-slip"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Inflatable Stand Up Paddle Board",
+    "image_url": "https://placehold.co/400x300?text=Paddle+Board",
+    "description": "Inflatable paddle board with pump, paddle, ankle leash, and backpack carry bag.",
+    "category": "Sports",
+    "manual_tags": [
+      "board",
+      "water",
+      "outdoor"
+    ],
+    "ai_tags": [
+      "paddle-board",
+      "inflatable",
+      "water-sports",
+      "outdoor",
+      "portable"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Training Football",
+    "image_url": "https://placehold.co/400x300?text=Training+Football",
+    "description": "Durable size 5 football designed for training sessions on grass and artificial turf.",
+    "category": "Sports",
+    "manual_tags": [
+      "football",
+      "training",
+      "ball"
+    ],
+    "ai_tags": [
+      "football",
+      "training",
+      "size-5",
+      "durable",
+      "turf"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Vitamin C Brightening Serum",
+    "image_url": "https://placehold.co/400x300?text=Vitamin+C+Serum",
+    "description": "Lightweight facial serum with vitamin C to brighten skin and reduce dullness.",
+    "category": "Beauty",
+    "manual_tags": [
+      "serum",
+      "skin",
+      "vitamin"
+    ],
+    "ai_tags": [
+      "serum",
+      "vitamin-c",
+      "brightening",
+      "skincare",
+      "lightweight"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Hydrating Aloe Vera Face Cream",
+    "image_url": "https://placehold.co/400x300?text=Aloe+Face+Cream",
+    "description": "Daily face cream with aloe vera for lightweight hydration and soothing skin care.",
+    "category": "Beauty",
+    "manual_tags": [
+      "cream",
+      "aloe",
+      "face"
+    ],
+    "ai_tags": [
+      "face-cream",
+      "aloe-vera",
+      "hydrating",
+      "soothing",
+      "skincare"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Matte Liquid Lipstick Set",
+    "image_url": "https://placehold.co/400x300?text=Liquid+Lipstick+Set",
+    "description": "Set of long-lasting matte liquid lipsticks in wearable everyday shades.",
+    "category": "Beauty",
+    "manual_tags": [
+      "lipstick",
+      "makeup",
+      "matte"
+    ],
+    "ai_tags": [
+      "lipstick",
+      "liquid",
+      "matte",
+      "long-lasting",
+      "makeup"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Argan Oil Hair Mask",
+    "image_url": "https://placehold.co/400x300?text=Argan+Hair+Mask",
+    "description": "Deep conditioning hair mask with argan oil for dry, frizzy, and damaged hair.",
+    "category": "Beauty",
+    "manual_tags": [
+      "hair",
+      "mask",
+      "oil"
+    ],
+    "ai_tags": [
+      "hair-mask",
+      "argan-oil",
+      "conditioning",
+      "dry-hair",
+      "frizz-control"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Gentle Foaming Face Cleanser",
+    "image_url": "https://placehold.co/400x300?text=Foaming+Cleanser",
+    "description": "Gentle foaming cleanser that removes daily dirt and oil without drying the skin.",
+    "category": "Beauty",
+    "manual_tags": [
+      "cleanser",
+      "face",
+      "skin"
+    ],
+    "ai_tags": [
+      "cleanser",
+      "foaming",
+      "gentle",
+      "oil-control",
+      "skincare"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Introduction to Python Programming",
+    "image_url": "https://placehold.co/400x300?text=Python+Programming+Book",
+    "description": "Beginner-friendly programming book covering Python syntax, data structures, and projects.",
+    "category": "Books",
+    "manual_tags": [
+      "python",
+      "programming",
+      "book"
+    ],
+    "ai_tags": [
+      "python",
+      "programming",
+      "beginner",
+      "coding",
+      "textbook"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Data Science Essentials Guide",
+    "image_url": "https://placehold.co/400x300?text=Data+Science+Book",
+    "description": "Practical guide to data science concepts, statistics, machine learning, and visualisation.",
+    "category": "Books",
+    "manual_tags": [
+      "data",
+      "science",
+      "guide"
+    ],
+    "ai_tags": [
+      "data-science",
+      "statistics",
+      "machine-learning",
+      "visualisation",
+      "guide"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Modern Web Development Handbook",
+    "image_url": "https://placehold.co/400x300?text=Web+Development+Book",
+    "description": "Handbook explaining HTML, CSS, JavaScript, backend basics, and deployment workflows.",
+    "category": "Books",
+    "manual_tags": [
+      "web",
+      "development",
+      "book"
+    ],
+    "ai_tags": [
+      "web-development",
+      "html",
+      "css",
+      "javascript",
+      "backend"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Digital Marketing Strategy Workbook",
+    "image_url": "https://placehold.co/400x300?text=Marketing+Workbook",
+    "description": "Workbook for planning digital campaigns, social media content, SEO, and analytics.",
+    "category": "Books",
+    "manual_tags": [
+      "marketing",
+      "business",
+      "workbook"
+    ],
+    "ai_tags": [
+      "digital-marketing",
+      "seo",
+      "social-media",
+      "analytics",
+      "workbook"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Research Methods for Computing Students",
+    "image_url": "https://placehold.co/400x300?text=Computing+Research+Methods",
+    "description": "Academic textbook covering research design, literature reviews, ethics, and data analysis for computing projects.",
+    "category": "Books",
+    "manual_tags": [
+      "research",
+      "computing",
+      "study"
+    ],
+    "ai_tags": [
+      "research-methods",
+      "computing",
+      "academic",
+      "ethics",
+      "data-analysis"
+    ]
+  }
+]

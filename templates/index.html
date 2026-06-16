@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block title %}Products - AI Product Tagging{% endblock %}
+
+{% block content %}
+  <section class="page-heading">
+    <h1>Product Listing</h1>
+    <p>Compare manual product tags with AI-generated tags across the product catalogue.</p>
+  </section>
+
+  {% if data_error %}
+    <p class="message error">{{ data_error }}</p>
+  {% else %}
+    <div class="product-grid" id="productGrid">
+      {% for product in products %}
+        <article class="card product-card {% if loop.index > 10 %}is-hidden{% endif %}">
+          <img src="{{ product.image_url }}" alt="{{ product.name }}">
+          <div class="card-body">
+            <p class="category">{{ product.category }}</p>
+            <h2>{{ product.name }}</h2>
+            <p>{{ product.description }}</p>
+
+            <div class="tag-block">
+              <strong>Manual tags</strong>
+              <div class="tags">
+                {% for tag in product.manual_tags %}
+                  <span class="tag">{{ tag }}</span>
+                {% endfor %}
+              </div>
+            </div>
+
+            <div class="tag-block">
+              <strong>AI tags</strong>
+              <div class="tags">
+                {% for tag in product.ai_tags %}
+                  <span class="tag ai">{{ tag }}</span>
+                {% endfor %}
+              </div>
+            </div>
+
+            <a class="button" href="{{ url_for('product_detail', product_id=product.id) }}">View Product</a>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+
+    {% if products|length > 10 %}
+      <button class="button secondary" id="loadMoreButton" type="button">Load more</button>
+    {% endif %}
+  {% endif %}
+
+  <script>
+    const loadMoreButton = document.getElementById("loadMoreButton");
+    const hiddenCards = Array.from(document.querySelectorAll(".product-card.is-hidden"));
+    let visibleCount = 0;
+
+    if (loadMoreButton) {
+      loadMoreButton.addEventListener("click", () => {
+        hiddenCards.slice(visibleCount, visibleCount + 10).forEach((card) => {
+          card.classList.remove("is-hidden");
+        });
+        visibleCount += 10;
+
+        if (visibleCount >= hiddenCards.length) {
+          loadMoreButton.style.display = "none";
+        }
+      });
+    }
+  </script>
+{% endblock %}

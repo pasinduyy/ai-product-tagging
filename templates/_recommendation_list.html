@@ -1,0 +1,29 @@
+{% if recommendations %}
+  <div class="recommendation-list">
+    {% for item in recommendations %}
+      <article class="card recommendation-card">
+        <img src="{{ item.product.image_url }}" alt="{{ item.product.name }}">
+        <div class="card-body">
+          <p class="category">{{ item.product.category }}</p>
+          <h3>{{ item.product.name }}</h3>
+          <p><strong>Similarity:</strong> {{ item.score_percent }}%</p>
+          <div class="tag-block">
+            <strong>Matched tags</strong>
+            <div class="tags">
+              {% if item.matched_tags %}
+                {% for tag in item.matched_tags %}
+                  <span class="tag match">{{ tag }}</span>
+                {% endfor %}
+              {% else %}
+                <span class="muted">No matched tags</span>
+              {% endif %}
+            </div>
+          </div>
+          <a class="button small" href="{{ url_for('product_detail', product_id=item.product.id) }}">View Product</a>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+{% else %}
+  <p class="muted">No recommendations available.</p>
+{% endif %}

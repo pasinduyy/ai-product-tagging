@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block title %}Product Details - AI Product Tagging{% endblock %}
+
+{% block content %}
+  {% if data_error %}
+    <p class="message error">{{ data_error }}</p>
+  {% else %}
+    <section class="product-detail">
+      <img src="{{ product.image_url }}" alt="{{ product.name }}">
+      <div>
+        <p class="category">{{ product.category }}</p>
+        <h1>{{ product.name }}</h1>
+        <p>{{ product.description }}</p>
+
+        <div class="tag-block">
+          <strong>Manual tags</strong>
+          <div class="tags">
+            {% for tag in product.manual_tags %}
+              <span class="tag">{{ tag }}</span>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="tag-block">
+          <strong>AI tags</strong>
+          <div class="tags">
+            {% for tag in product.ai_tags %}
+              <span class="tag ai">{{ tag }}</span>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Edit Product</h2>
+      <form method="post" action="{{ url_for('save_product', product_id=product.id) }}" class="form-grid">
+        <label>
+          Name
+          <input type="text" name="name" value="{{ product.name }}" required>
+        </label>
+        <label>
+          Category
+          <input type="text" name="category" value="{{ product.category }}" required>
+        </label>
+        <label class="full-width">
+          Description
+          <textarea name="description" rows="4" required>{{ product.description }}</textarea>
+        </label>
+        <label class="full-width">
+          Manual tags
+          <input type="text" name="manual_tags" value="{{ format_tags(product.manual_tags) }}">
+        </label>
+        <label class="full-width">
+          AI tags
+          <input type="text" name="ai_tags" value="{{ format_tags(product.ai_tags) }}">
+        </label>
+        <div class="form-actions full-width">
+          <button class="button" type="submit">Save Product</button>
+        </div>
+      </form>
+
+      <form method="post" action="{{ url_for('generate_tags', product_id=product.id) }}" class="generate-form">
+        {% if openai_configured %}
+          <button class="button secondary" type="submit">Generate AI Tags</button>
+        {% else %}
+          <button class="button secondary" type="submit" disabled>Generate AI Tags</button>
+          <p class="small-note">OPENAI_API_KEY is not configured.</p>
+        {% endif %}
+      </form>
+    </section>
+
+    <section class="recommendation-columns">
+      <div>
+        <h2>Recommended Products Using Manual Tags</h2>
+        {% set recommendations = manual_recommendations %}
+        {% include "_recommendation_list.html" %}
+      </div>
+      <div>
+        <h2>Recommended Products Using AI Tags</h2>
+        {% set recommendations = ai_recommendations %}
+        {% include "_recommendation_list.html" %}
+      </div>
+    </section>
+  {% endif %}
+{% endblock %}
